@@ -1,0 +1,35 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(unzip -p \"DOC-20260423-WA0005..docx\" word/document.xml)",
+      "Bash(unzip -p \"Formatted_Ecommerce_Proposal \\(1\\).docx\" word/document.xml)",
+      "Bash($PY *)",
+      "Bash(cygpath -w /tmp/doc1.xml)",
+      "Bash(/c/Users/nomia/AppData/Local/Programs/Python/Python38/python.exe -c ' *)",
+      "Bash(PYTHONIOENCODING=utf-8 $PY *)",
+      "Bash(npm --version)",
+      "Bash(npm install *)",
+      "Bash(node --check server.js)",
+      "Bash(node --check seed.js)",
+      "Bash(node --check controllers/productController.js)",
+      "Bash(node --check models/Product.js)",
+      "Bash(node --check routes/products.js)",
+      "Bash(npm run *)",
+      "Bash(unzip -l \"Formatted_Ecommerce_Proposal \\(1\\).docx\")",
+      "Bash(unzip -l \"DOC-20260423-WA0005..docx\")",
+      "Bash(mkdir -p /tmp/extracted)",
+      "Bash(unzip -o \"Formatted_Ecommerce_Proposal \\(1\\).docx\" \"word/media/*\" -d /tmp/extracted/)",
+      "Bash(node --check models/User.js)",
+      "Bash(node --check middleware/auth.js)",
+      "Bash(node --check controllers/authController.js)",
+      "Bash(node --check routes/auth.js)",
+      "Bash(node --check utils/token.js)",
+      "Bash(curl -s http://localhost:5000/api/health)",
+      "Bash(curl *)",
+      "Bash(node --check models/Order.js)",
+      "Bash(node --check controllers/orderController.js)",
+      "Bash(node --check routes/orders.js)",
+      "Bash(node --check data/products.js)"
+    ]
+  }
+}
